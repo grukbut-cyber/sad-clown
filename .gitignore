@@ -1,0 +1,33 @@
+# Godot cache
+.godot/
+game/.godot/
+*.import.tmp
+
+# Backups and generated previews
+/backups/
+backup_*/
+game/tools/backup_*/
+game/tools/preview_*/
+game/tools/raw_*/
+__pycache__/
+*.pyc
+
+# Screenshots, logs, temp
+screenshots/
+*.log
+*.tmp
+.cache/
+node_modules/
+
+# Private design notes, chat transcripts, and reference/style explorations
+# (kept local; not published to the public repo)
+/BRIEF.md
+/brief-prompt.md
+/build-*.md
+/source-chat.md
+/ref/
+/source_sheets/
+/styles/
+
+# Web export binaries live on the gh-pages branch only
+/web-export/

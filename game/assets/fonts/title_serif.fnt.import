@@ -1,0 +1,17 @@
+[remap]
+
+importer="font_data_bmfont"
+type="FontFile"
+uid="uid://csg1gqyfdfi0d"
+path="res://.godot/imported/title_serif.fnt-9f15b62731a93a81cf87e095f5543a5d.fontdata"
+
+[deps]
+
+source_file="res://assets/fonts/title_serif.fnt"
+dest_files=["res://.godot/imported/title_serif.fnt-9f15b62731a93a81cf87e095f5543a5d.fontdata"]
+
+[params]
+
+fallbacks=[]
+compress=true
+scaling_mode=2

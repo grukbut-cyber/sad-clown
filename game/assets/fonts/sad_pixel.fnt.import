@@ -1,0 +1,17 @@
+[remap]
+
+importer="font_data_bmfont"
+type="FontFile"
+uid="uid://m5bmdi27awms"
+path="res://.godot/imported/sad_pixel.fnt-160f39795e6bc2533cf34c8b66a2e062.fontdata"
+
+[deps]
+
+source_file="res://assets/fonts/sad_pixel.fnt"
+dest_files=["res://.godot/imported/sad_pixel.fnt-160f39795e6bc2533cf34c8b66a2e062.fontdata"]
+
+[params]
+
+fallbacks=[]
+compress=true
+scaling_mode=2

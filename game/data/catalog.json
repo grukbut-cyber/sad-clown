@@ -1,0 +1,1435 @@
+{
+  "palette": {
+    "void": "0B0816",
+    "midnight": "17112B",
+    "deep": "241A40",
+    "night": "322454",
+    "bruised": "44306A",
+    "plum": "5C437F",
+    "twilight": "7E66A0",
+    "pale": "A895C4",
+    "mist": "CFC3E2",
+    "plum_shadow": "3A2448",
+    "burgundy_shadow": "2E1322",
+    "burgundy": "55203A",
+    "crimson": "7E2E42",
+    "rust": "A34A3C",
+    "burnt": "C96E3A",
+    "amber": "E9A25A",
+    "warm_shadow": "5A4036",
+    "cream_shade": "8E6250",
+    "warm_cream": "C2947A",
+    "lantern": "ECC9A4",
+    "mauve": "6E4A72",
+    "moon": "E9DFC8",
+    "paint": "BDB3C6",
+    "nose": "9E3B45",
+    "tear": "6E86B8",
+    "brass": "8C6A33",
+    "gold": "C29A4E",
+    "twinkle": "EBCB7A",
+    "glint": "F8E9B8"
+  },
+  "items": [
+    {
+      "id": "coat_patchwork",
+      "name": "Patchwork Duster",
+      "slot": "coat",
+      "shape": "duster",
+      "starter": true,
+      "price": 0,
+      "stats": {
+        "cozy": 1
+      },
+      "colors": [
+        "burgundy",
+        "rust",
+        "plum",
+        "gold"
+      ]
+    },
+    {
+      "id": "coat_waistcoat",
+      "name": "Plum Waistcoat",
+      "slot": "coat",
+      "shape": "vest",
+      "starter": true,
+      "price": 0,
+      "stats": {
+        "bold": 1
+      },
+      "colors": [
+        "plum",
+        "night",
+        "gold",
+        "pale"
+      ]
+    },
+    {
+      "id": "coat_capelet",
+      "name": "Burgundy Capelet",
+      "slot": "coat",
+      "shape": "cape",
+      "starter": true,
+      "price": 0,
+      "stats": {
+        "moon": 1
+      },
+      "colors": [
+        "burgundy",
+        "burgundy_shadow",
+        "gold",
+        "crimson"
+      ]
+    },
+    {
+      "id": "coat_opera",
+      "name": "Velvet Opera Coat",
+      "slot": "coat",
+      "shape": "duster",
+      "starter": false,
+      "price": 10,
+      "stats": {
+        "bold": 2,
+        "tears": 1
+      },
+      "colors": [
+        "crimson",
+        "burgundy",
+        "gold",
+        "lantern"
+      ]
+    },
+    {
+      "id": "coat_ringmaster",
+      "name": "Ringmaster Jacket",
+      "slot": "coat",
+      "shape": "jacket",
+      "starter": false,
+      "price": 10,
+      "stats": {
+        "bold": 2
+      },
+      "colors": [
+        "rust",
+        "burgundy_shadow",
+        "twinkle",
+        "warm_cream"
+      ]
+    },
+    {
+      "id": "coat_silk",
+      "name": "Lantern Silk Wrap",
+      "slot": "coat",
+      "shape": "wrap",
+      "starter": false,
+      "price": 8,
+      "stats": {
+        "moon": 1,
+        "cozy": 1
+      },
+      "colors": [
+        "burnt",
+        "rust",
+        "amber",
+        "glint"
+      ]
+    },
+    {
+      "id": "coat_bolero",
+      "name": "Quilted Bolero",
+      "slot": "coat",
+      "shape": "bolero",
+      "starter": false,
+      "price": 7,
+      "stats": {
+        "cozy": 2
+      },
+      "colors": [
+        "mauve",
+        "plum_shadow",
+        "gold",
+        "pale"
+      ]
+    },
+    {
+      "id": "coat_moth",
+      "name": "Mothwing Capelet",
+      "slot": "coat",
+      "shape": "cape",
+      "starter": false,
+      "price": 9,
+      "stats": {
+        "moon": 2
+      },
+      "colors": [
+        "night",
+        "midnight",
+        "pale",
+        "twinkle"
+      ]
+    },
+    {
+      "id": "coat_harlequin",
+      "name": "Harlequin Longcoat",
+      "slot": "coat",
+      "shape": "duster",
+      "starter": false,
+      "price": 11,
+      "stats": {
+        "tears": 1,
+        "bold": 1
+      },
+      "colors": [
+        "deep",
+        "crimson",
+        "gold",
+        "moon"
+      ]
+    },
+    {
+      "id": "bot_stripes",
+      "name": "Striped Trousers",
+      "slot": "bottom",
+      "shape": "trousers",
+      "starter": true,
+      "price": 0,
+      "stats": {
+        "bold": 1
+      },
+      "colors": [
+        "deep",
+        "plum",
+        "gold",
+        "night"
+      ]
+    },
+    {
+      "id": "bot_rust_skirt",
+      "name": "Rust Skirt",
+      "slot": "bottom",
+      "shape": "skirt",
+      "starter": true,
+      "price": 0,
+      "stats": {
+        "cozy": 1
+      },
+      "colors": [
+        "rust",
+        "burgundy",
+        "gold",
+        "cream_shade"
+      ]
+    },
+    {
+      "id": "bot_bloomers",
+      "name": "Violet Bloomers",
+      "slot": "bottom",
+      "shape": "bloomers",
+      "starter": true,
+      "price": 0,
+      "stats": {
+        "tears": 1
+      },
+      "colors": [
+        "plum",
+        "night",
+        "pale",
+        "gold"
+      ]
+    },
+    {
+      "id": "bot_starry",
+      "name": "Starry Night Dress",
+      "slot": "bottom",
+      "shape": "dress",
+      "starter": false,
+      "price": 11,
+      "stats": {
+        "moon": 2,
+        "cozy": 1
+      },
+      "colors": [
+        "midnight",
+        "deep",
+        "twinkle",
+        "pale"
+      ]
+    },
+    {
+      "id": "bot_bustle",
+      "name": "Crimson Bustle",
+      "slot": "bottom",
+      "shape": "skirt",
+      "starter": false,
+      "price": 9,
+      "stats": {
+        "bold": 1,
+        "tears": 1
+      },
+      "colors": [
+        "crimson",
+        "burgundy_shadow",
+        "gold",
+        "lantern"
+      ]
+    },
+    {
+      "id": "bot_goldthread",
+      "name": "Gold-Thread Trousers",
+      "slot": "bottom",
+      "shape": "trousers",
+      "starter": false,
+      "price": 8,
+      "stats": {
+        "bold": 1,
+        "moon": 1
+      },
+      "colors": [
+        "plum_shadow",
+        "night",
+        "twinkle",
+        "gold"
+      ]
+    },
+    {
+      "id": "bot_sash",
+      "name": "Antique Sash",
+      "slot": "bottom",
+      "shape": "sash",
+      "starter": false,
+      "price": 5,
+      "stats": {
+        "cozy": 1
+      },
+      "colors": [
+        "gold",
+        "brass",
+        "burgundy",
+        "glint"
+      ]
+    },
+    {
+      "id": "bot_tail",
+      "name": "Tailcoat Tails",
+      "slot": "bottom",
+      "shape": "tails",
+      "starter": false,
+      "price": 6,
+      "stats": {
+        "bold": 1
+      },
+      "colors": [
+        "burgundy",
+        "midnight",
+        "gold",
+        "warm_cream"
+      ]
+    },
+    {
+      "id": "hat_nightcap",
+      "name": "Soft Nightcap",
+      "slot": "hat",
+      "shape": "nightcap",
+      "starter": true,
+      "price": 0,
+      "stats": {
+        "cozy": 1
+      },
+      "colors": [
+        "burgundy",
+        "crimson",
+        "gold",
+        "lantern"
+      ]
+    },
+    {
+      "id": "hat_pin",
+      "name": "Brass Moon Pin",
+      "slot": "hat",
+      "shape": "pin",
+      "starter": true,
+      "price": 0,
+      "stats": {
+        "moon": 1
+      },
+      "colors": [
+        "gold",
+        "brass",
+        "twinkle",
+        "glint"
+      ]
+    },
+    {
+      "id": "hat_ribbon",
+      "name": "Drooped Ribbon",
+      "slot": "hat",
+      "shape": "ribbon",
+      "starter": true,
+      "price": 0,
+      "stats": {
+        "tears": 1
+      },
+      "colors": [
+        "mauve",
+        "pale",
+        "gold",
+        "burgundy"
+      ]
+    },
+    {
+      "id": "hat_crescent",
+      "name": "Crescent Clown Hat",
+      "slot": "hat",
+      "shape": "crescent",
+      "starter": false,
+      "price": 0,
+      "special": true,
+      "stats": {
+        "moon": 2,
+        "bold": 1
+      },
+      "colors": [
+        "moon",
+        "paint",
+        "gold",
+        "twinkle"
+      ]
+    },
+    {
+      "id": "hat_tophat",
+      "name": "Ticket-Stub Top Hat",
+      "slot": "hat",
+      "shape": "tophat",
+      "starter": false,
+      "price": 10,
+      "stats": {
+        "bold": 2
+      },
+      "colors": [
+        "midnight",
+        "deep",
+        "gold",
+        "rust"
+      ]
+    },
+    {
+      "id": "hat_veil",
+      "name": "Widow Veil",
+      "slot": "hat",
+      "shape": "veil",
+      "starter": false,
+      "price": 8,
+      "stats": {
+        "tears": 2
+      },
+      "colors": [
+        "midnight",
+        "plum_shadow",
+        "pale",
+        "mist"
+      ]
+    },
+    {
+      "id": "hat_hood",
+      "name": "Lantern Hood",
+      "slot": "hat",
+      "shape": "hood",
+      "starter": false,
+      "price": 7,
+      "stats": {
+        "cozy": 1,
+        "moon": 1
+      },
+      "colors": [
+        "burnt",
+        "rust",
+        "amber",
+        "burgundy"
+      ]
+    },
+    {
+      "id": "acc_ruff",
+      "name": "Ruffled Collar",
+      "slot": "accessory",
+      "shape": "ruff",
+      "starter": true,
+      "price": 0,
+      "stats": {
+        "cozy": 1
+      },
+      "colors": [
+        "lantern",
+        "warm_cream",
+        "cream_shade",
+        "moon"
+      ]
+    },
+    {
+      "id": "acc_scarf",
+      "name": "Knit Dusk Scarf",
+      "slot": "accessory",
+      "shape": "scarf",
+      "starter": true,
+      "price": 0,
+      "stats": {
+        "tears": 1,
+        "cozy": 1
+      },
+      "colors": [
+        "mauve",
+        "plum",
+        "gold",
+        "pale"
+      ]
+    },
+    {
+      "id": "acc_brooch",
+      "name": "Moon Brooch",
+      "slot": "accessory",
+      "shape": "brooch",
+      "starter": true,
+      "price": 0,
+      "stats": {
+        "moon": 1
+      },
+      "colors": [
+        "twinkle",
+        "gold",
+        "brass",
+        "glint"
+      ]
+    },
+    {
+      "id": "acc_tears",
+      "name": "Tear-Stitch Scarf",
+      "slot": "accessory",
+      "shape": "scarf",
+      "starter": false,
+      "price": 6,
+      "stats": {
+        "tears": 2
+      },
+      "colors": [
+        "tear",
+        "night",
+        "mist",
+        "pale"
+      ]
+    },
+    {
+      "id": "acc_choker",
+      "name": "Brass Bell Choker",
+      "slot": "accessory",
+      "shape": "choker",
+      "starter": false,
+      "price": 5,
+      "stats": {
+        "bold": 1
+      },
+      "colors": [
+        "brass",
+        "gold",
+        "twinkle",
+        "warm_shadow"
+      ]
+    },
+    {
+      "id": "acc_gloves",
+      "name": "Moon-Button Gloves",
+      "slot": "accessory",
+      "shape": "gloves",
+      "starter": false,
+      "price": 6,
+      "stats": {
+        "cozy": 1,
+        "moon": 1
+      },
+      "colors": [
+        "moon",
+        "paint",
+        "gold",
+        "cream_shade"
+      ]
+    },
+    {
+      "id": "acc_boa",
+      "name": "Dusty Feather Boa",
+      "slot": "accessory",
+      "shape": "boa",
+      "starter": false,
+      "price": 9,
+      "stats": {
+        "tears": 1,
+        "bold": 1
+      },
+      "colors": [
+        "pale",
+        "plum",
+        "mist",
+        "gold"
+      ]
+    },
+    {
+      "id": "coat_pierrot_cape",
+      "name": "Midnight Pierrot Cape",
+      "slot": "coat",
+      "price": 11,
+      "stats": {
+        "moon": 2,
+        "tears": 1
+      },
+      "starter": false,
+      "special": false
+    },
+    {
+      "id": "coat_brass_tailcoat",
+      "name": "Brass-Button Tailcoat",
+      "slot": "coat",
+      "price": 12,
+      "stats": {
+        "bold": 2,
+        "cozy": 1
+      },
+      "starter": false,
+      "special": false
+    },
+    {
+      "id": "bot_star_trousers",
+      "name": "Star-Stitched Trousers",
+      "slot": "bottom",
+      "price": 10,
+      "stats": {
+        "moon": 2,
+        "cozy": 1
+      },
+      "starter": false,
+      "special": false
+    },
+    {
+      "id": "bot_velvet_skirt",
+      "name": "Velvet Troupe Skirt",
+      "slot": "bottom",
+      "price": 11,
+      "stats": {
+        "tears": 1,
+        "cozy": 2
+      },
+      "starter": false,
+      "special": false
+    },
+    {
+      "id": "hat_moth_fascinator",
+      "name": "Moth-Wing Fascinator",
+      "slot": "hat",
+      "price": 10,
+      "stats": {
+        "moon": 2,
+        "tears": 1
+      },
+      "starter": false,
+      "special": false
+    },
+    {
+      "id": "hat_clockwork_top",
+      "name": "Clockwork Top Hat",
+      "slot": "hat",
+      "price": 12,
+      "stats": {
+        "bold": 2,
+        "moon": 1
+      },
+      "starter": false,
+      "special": false
+    },
+    {
+      "id": "acc_tear_pendant",
+      "name": "Silver Tear Pendant",
+      "slot": "accessory",
+      "price": 8,
+      "stats": {
+        "tears": 2,
+        "moon": 1
+      },
+      "starter": false,
+      "special": false
+    },
+    {
+      "id": "acc_pocket_watch",
+      "name": "Lantern Pocket Watch",
+      "slot": "accessory",
+      "price": 9,
+      "stats": {
+        "moon": 1,
+        "bold": 2
+      },
+      "starter": false,
+      "special": false
+    },
+    {
+      "id": "acc_lace_shawl",
+      "name": "Burgundy Lace Shawl",
+      "slot": "accessory",
+      "price": 10,
+      "stats": {
+        "cozy": 2,
+        "tears": 1
+      },
+      "starter": false,
+      "special": false
+    },
+    {
+      "id": "acc_moon_ribbon",
+      "name": "Moon-Charm Ribbon",
+      "slot": "accessory",
+      "price": 7,
+      "stats": {
+        "moon": 1,
+        "cozy": 1
+      },
+      "starter": false,
+      "special": false
+    },
+    {
+      "id": "acc_vesper_ribbon",
+      "name": "Vesper's Velvet Ribbon",
+      "slot": "accessory",
+      "shape": "ribbon",
+      "starter": false,
+      "bond_only": true,
+      "price": 0,
+      "stats": {
+        "tears": 1,
+        "moon": 1
+      },
+      "colors": [
+        "crimson",
+        "twinkle gold"
+      ]
+    },
+    {
+      "id": "acc_marlowe_wick",
+      "name": "Marlowe's Brass Wick",
+      "slot": "accessory",
+      "shape": "pendant",
+      "starter": false,
+      "bond_only": true,
+      "price": 0,
+      "stats": {
+        "cozy": 1,
+        "bold": 1
+      },
+      "colors": [
+        "brass",
+        "amber glow"
+      ]
+    },
+    {
+      "id": "hat_bram_cap",
+      "name": "Bram's Mender Cap",
+      "slot": "hat",
+      "shape": "cap",
+      "starter": false,
+      "bond_only": true,
+      "price": 0,
+      "stats": {
+        "bold": 2
+      },
+      "colors": [
+        "plum shadow",
+        "rust"
+      ]
+    },
+    {
+      "id": "acc_nell_thimble",
+      "name": "Nell's Gilded Thimble",
+      "slot": "accessory",
+      "shape": "pendant",
+      "starter": false,
+      "bond_only": true,
+      "price": 0,
+      "stats": {
+        "cozy": 1,
+        "moon": 1
+      },
+      "colors": [
+        "antique gold",
+        "twinkle gold"
+      ]
+    },
+    {
+      "id": "acc_sable_tarot",
+      "name": "Sable's Moon Amulet",
+      "slot": "accessory",
+      "shape": "pendant",
+      "starter": false,
+      "bond_only": true,
+      "price": 0,
+      "stats": {
+        "moon": 2
+      },
+      "colors": [
+        "deep burgundy",
+        "twinkle gold"
+      ]
+    },
+    {
+      "id": "hat_pietro_beret",
+      "name": "Pietro's Stagehand Cap",
+      "slot": "hat",
+      "shape": "cap",
+      "starter": false,
+      "bond_only": true,
+      "price": 0,
+      "stats": {
+        "cozy": 1,
+        "bold": 1
+      },
+      "colors": [
+        "deep burgundy",
+        "brass"
+      ]
+    },
+    {
+      "id": "coat_starlight_gala",
+      "name": "Starlight Gala Coat",
+      "slot": "coat",
+      "shape": "duster",
+      "starter": false,
+      "gala_reward": true,
+      "price": 0,
+      "stats": {
+        "moon": 2,
+        "bold": 2,
+        "cozy": 1
+      },
+      "colors": [
+        "night",
+        "burgundy",
+        "gold",
+        "glint"
+      ]
+    },
+    {
+      "id": "hat_starlight_crown",
+      "name": "Starlight Crown",
+      "slot": "hat",
+      "shape": "crown",
+      "starter": false,
+      "gala_reward": true,
+      "price": 0,
+      "stats": {
+        "moon": 2,
+        "bold": 2
+      },
+      "colors": [
+        "gold",
+        "twinkle",
+        "burgundy",
+        "glint"
+      ]
+    },
+    {
+      "id": "acc_monocle",
+      "name": "Crescent Monocle",
+      "slot": "accessory",
+      "shape": "monocle",
+      "starter": false,
+      "atelier": true,
+      "price": 4,
+      "stats": {
+        "moon": 1
+      },
+      "colors": [
+        "gold",
+        "twinkle",
+        "mist",
+        "brass"
+      ]
+    },
+    {
+      "id": "acc_lantern_brooch",
+      "name": "Lantern Lapel Brooch",
+      "slot": "accessory",
+      "shape": "brooch",
+      "starter": false,
+      "atelier": true,
+      "price": 4,
+      "stats": {
+        "cozy": 1
+      },
+      "colors": [
+        "amber",
+        "gold",
+        "crimson",
+        "glint"
+      ]
+    },
+    {
+      "id": "acc_capelet",
+      "name": "Velvet Opera Capelet",
+      "slot": "accessory",
+      "shape": "capelet",
+      "starter": false,
+      "atelier": true,
+      "price": 7,
+      "stats": {
+        "bold": 1,
+        "moon": 1
+      },
+      "colors": [
+        "burgundy",
+        "crimson",
+        "gold",
+        "twinkle"
+      ]
+    },
+    {
+      "id": "acc_star_pins",
+      "name": "Starlight Collar Pins",
+      "slot": "accessory",
+      "shape": "pins",
+      "starter": false,
+      "atelier": true,
+      "price": 6,
+      "stats": {
+        "moon": 1,
+        "cozy": 1
+      },
+      "colors": [
+        "gold",
+        "twinkle",
+        "glint",
+        "brass"
+      ]
+    },
+    {
+      "id": "acc_chain",
+      "name": "Gilded Pocket Chain",
+      "slot": "accessory",
+      "shape": "chain",
+      "starter": false,
+      "atelier": true,
+      "price": 5,
+      "stats": {
+        "bold": 1
+      },
+      "colors": [
+        "gold",
+        "brass",
+        "twinkle",
+        "midnight"
+      ]
+    },
+    {
+      "id": "acc_moth_pin",
+      "name": "Midnight Moth Hairpin",
+      "slot": "accessory",
+      "shape": "hairpin",
+      "starter": false,
+      "atelier": true,
+      "price": 6,
+      "stats": {
+        "tears": 1,
+        "cozy": 1
+      },
+      "colors": [
+        "plum",
+        "bruised",
+        "twinkle",
+        "gold"
+      ]
+    }
+  ],
+  "decor": {
+    "curtains": [
+      {
+        "id": "bare",
+        "name": "Bare rods",
+        "unlock": "start"
+      },
+      {
+        "id": "velvet",
+        "name": "Burgundy velvet",
+        "unlock": "start"
+      },
+      {
+        "id": "moonlace",
+        "name": "Moon-lace drapes",
+        "unlock": "start"
+      },
+      {
+        "id": "stars",
+        "name": "Gold-star sheers",
+        "unlock": "curio_scrap"
+      },
+      {
+        "id": "troupe_banner",
+        "name": "Troupe pennants",
+        "unlock": "ledger_found"
+      },
+      {
+        "id": "fortune_drapes",
+        "name": "Sable's Velvet Drapes",
+        "unlock": "bond_sable_3"
+      },
+      {
+        "id": "nell_silk",
+        "name": "Nell's Starlight Silk",
+        "unlock": "bond_nell_3"
+      }
+    ],
+    "rug": [
+      {
+        "id": "bare",
+        "name": "Bare boards",
+        "unlock": "start"
+      },
+      {
+        "id": "crescent",
+        "name": "Crescent rug",
+        "unlock": "start"
+      },
+      {
+        "id": "starlight",
+        "name": "Starlight weave",
+        "unlock": "start"
+      },
+      {
+        "id": "runner",
+        "name": "Rust runner",
+        "unlock": "curio_scrap"
+      },
+      {
+        "id": "velvet_patch",
+        "name": "Velvet patchwork",
+        "unlock": "ledger_found"
+      },
+      {
+        "id": "lantern_weave",
+        "name": "Pietro's Lantern Rug",
+        "unlock": "bond_pietro_3"
+      }
+    ],
+    "cushions": [
+      {
+        "id": "plain",
+        "name": "Plain cushions",
+        "unlock": "start"
+      },
+      {
+        "id": "moons",
+        "name": "Moon cushions",
+        "unlock": "start"
+      },
+      {
+        "id": "velvet_gold",
+        "name": "Gilt bolsters",
+        "unlock": "start"
+      },
+      {
+        "id": "stars",
+        "name": "Star cushions",
+        "unlock": "curio_glass"
+      },
+      {
+        "id": "moth_silk",
+        "name": "Moth-silk pillows",
+        "unlock": "ledger_found"
+      },
+      {
+        "id": "vesper_lace",
+        "name": "Vesper's Lace Pillows",
+        "unlock": "bond_vesper_3"
+      }
+    ],
+    "shelf": [
+      {
+        "id": "empty",
+        "name": "Empty shelf",
+        "unlock": "start"
+      },
+      {
+        "id": "bottles",
+        "name": "Lantern bottles",
+        "unlock": "start"
+      },
+      {
+        "id": "musicbox",
+        "name": "Music box",
+        "unlock": "start"
+      },
+      {
+        "id": "curios",
+        "name": "Curio shelf",
+        "unlock": "curio_glass"
+      },
+      {
+        "id": "troupe_relics",
+        "name": "Troupe relics",
+        "unlock": "ledger_found"
+      },
+      {
+        "id": "brass_orbs",
+        "name": "Marlowe's Glow Orbs",
+        "unlock": "bond_marlowe_3"
+      },
+      {
+        "id": "mender_tools",
+        "name": "Bram's Keepsake Box",
+        "unlock": "bond_bram_3"
+      }
+    ]
+  },
+  "hair_styles": [
+    "Gothic Ponytail",
+    "Long waves",
+    "Low bun",
+    "Cropped",
+    "Jaw bob",
+    "Curtain hair",
+    "Swept up",
+    "Low twists",
+    "Curly bob",
+    "Troupe waves"
+  ],
+  "hair_colors": [
+    {
+      "name": "Midnight",
+      "color": "midnight"
+    },
+    {
+      "name": "Bruise",
+      "color": "bruised"
+    },
+    {
+      "name": "Burgundy",
+      "color": "burgundy"
+    },
+    {
+      "name": "Antique",
+      "color": "gold"
+    },
+    {
+      "name": "Mist",
+      "color": "mist"
+    },
+    {
+      "name": "Rust",
+      "color": "rust"
+    },
+    {
+      "name": "Velvet Rose",
+      "color": "rose"
+    },
+    {
+      "name": "Copper",
+      "color": "copper"
+    }
+  ],
+  "makeups": [
+    "Gothic Tear",
+    "Twin tears",
+    "Star and moon",
+    "Goth eyes",
+    "Subtle line",
+    "Dramatic lips",
+    "Crescent tear",
+    "Diamond eyes",
+    "Starlight liner",
+    "Velvet diamond",
+    "Crescent Tears",
+    "Gilded Harlequin"
+  ],
+  "tones": [
+    "Lantern paint",
+    "Warm paint",
+    "Moon paint"
+  ],
+  "builds": [
+    "Petite",
+    "Hourglass",
+    "Curvy",
+    "Voluptuous",
+    "Full-Figured"
+  ],
+  "heights": [
+    "Petite",
+    "Average",
+    "Tall"
+  ],
+  "ratios": [
+    "Subtle",
+    "Natural",
+    "Full",
+    "Dramatic"
+  ],
+  "npcs": [
+    {
+      "id": "marlowe",
+      "name": "Marlowe",
+      "role": "Lantern Keeper",
+      "blurb": "Tall adult keeper with lantern soot on his cuffs and a low, dry laugh."
+    },
+    {
+      "id": "vesper",
+      "name": "Vesper",
+      "role": "Ticket Cutter",
+      "blurb": "Silver-streaked adult pierrot who still punches tickets for empty trains."
+    },
+    {
+      "id": "bram",
+      "name": "Bram",
+      "role": "Quiet Mender",
+      "blurb": "Broad-shouldered retired strongman who fixes busted circus crates."
+    },
+    {
+      "id": "nell",
+      "name": "Nell",
+      "role": "Circus Tailor",
+      "blurb": "Sharp-eyed midway tailor who stitches moonlight velvet and gold buttons."
+    },
+    {
+      "id": "sable",
+      "name": "Sable",
+      "role": "Velvet Tarot Reader",
+      "blurb": "Dry-witted adult fortuneteller who reads candle smoke and moonlit arcana in the Velvet Tent."
+    },
+    {
+      "id": "pietro",
+      "name": "Pietro",
+      "role": "Lantern Booth Host",
+      "blurb": "Theatrical retired adult stagehand who runs the Lantern Ring Toss with warm, booming encouragement."
+    }
+  ],
+  "keepsakes": [
+    {
+      "id": "ks_velvet_moon",
+      "name": "The Velvet Moon",
+      "source": "Midnight Tarot",
+      "desc": "A midnight arcana card smelling of wax and cedar. Its silver crescent glows softly in the dark."
+    },
+    {
+      "id": "ks_lantern_moth",
+      "name": "The Lantern Moth",
+      "source": "Lantern Ring Toss",
+      "desc": "A tiny hammered-brass moth won at Pietro's booth. Said to guide strays home along the tracks."
+    },
+    {
+      "id": "ks_silver_jester",
+      "name": "The Silver Jester",
+      "source": "Fortune Tent",
+      "desc": "An antique troupe medallion celebrating those who still laugh gently when the rain rolls in."
+    },
+    {
+      "id": "ks_midnight_train",
+      "name": "The Midnight Train",
+      "source": "Midnight Tarot",
+      "desc": "A punched copper stub for an unscheduled 2:14 AM departure through silver fog."
+    },
+    {
+      "id": "ks_paper_crown",
+      "name": "The Paper Crown",
+      "source": "Lantern Ring Toss",
+      "desc": "Folded from gilded playbill parchment. Light as a sigh, prized by the oldest circus hands."
+    },
+    {
+      "id": "ks_troupe_ledger",
+      "name": "The Troupe Ledger",
+      "source": "Second Cart",
+      "desc": "Found in the sleeper car chest: inked names, quiet promises, and midnight tea recipes of the troupe."
+    },
+    {
+      "id": "ks_rusty_crowbar",
+      "name": "Bram's Crowbar",
+      "source": "Lantern Midway",
+      "desc": "Weathered iron wrapped in burgundy twine. Opens jammed train doors and stubborn secrets alike."
+    },
+    {
+      "id": "ks_gilt_fabric",
+      "name": "Gilt Stage Scrap",
+      "source": "Second Cart",
+      "desc": "A strip of star-stitched curtain salvaged from an older big top, still warm with lantern dust."
+    },
+    {
+      "id": "ks_spotlight_ribbon",
+      "name": "The Spotlight Ribbon",
+      "source": "Moonlit Big Top",
+      "desc": "A golden satin streamer caught drifting down from the center-ring spotlight after your midnight bow."
+    },
+    {
+      "id": "ks_encore_rose",
+      "name": "Encore Rose",
+      "source": "Moonlit Big Top",
+      "desc": "A velvet-petaled rose tossed into the sawdust ring by the cheering troupe after a standing ovation."
+    },
+    {
+      "id": "ks_archadia_seal",
+      "name": "The Archadia Seal",
+      "source": "Starlight Gala",
+      "desc": "An antique gilded wax seal stamped with a crescent moon over twin circus rails - emblem of the Archadia Twilight Troupe."
+    },
+    {
+      "id": "ks_rail_ticket",
+      "name": "The Brass Rail Ticket",
+      "source": "Troupe Notice Board",
+      "desc": "A gleaming brass platform ticket punched with three crescent moons - earned by helping the Archadia troupe through their nightly errands."
+    },
+    {
+      "id": "ks_chime_key",
+      "name": "The Clockwork Chime Key",
+      "source": "Midnight Music Box (Clear all 3 rounds)",
+      "desc": "A tiny brass wind-up key that hums a twilight minor-ninth chord when held near a lantern."
+    },
+    {
+      "id": "ks_scrapbook_seal",
+      "name": "The Brass Scrapbook Seal",
+      "source": "Circus Scrapbook (6 Milestone Stamps)",
+      "desc": "A warm brass seal pressed by the troupe chronicler. It marks the nights you gathered six shining memories."
+    },
+    {
+      "id": "playbill_v10",
+      "name": "Curtain Call Playbill",
+      "source": "Archadia Twilight Troupe Curtain Call (v1.0)",
+      "desc": "A gilded velvet playbill signed by all six regulars of the Archadia Twilight Troupe, celebrating your nights beneath the moonlit lanterns."
+    }
+  ],
+  "gifts": [
+    {
+      "id": "gift_tea",
+      "name": "Spiced Lantern Tea",
+      "price": 5,
+      "fav_npc": "marlowe",
+      "hint": "Warm clove & amber - Marlowe's favorite",
+      "fav_line": "Marlowe lifts the tin and breathes in the clove steam. \"Spiced Lantern Tea... you remembered how cold the rails get at two in the morning. Here, sit by the flame with me.\""
+    },
+    {
+      "id": "gift_moonflower",
+      "name": "Pressed Moonflower",
+      "price": 5,
+      "fav_npc": "vesper",
+      "hint": "Silver twilight petals - Vesper's favorite",
+      "fav_line": "Vesper tucks the silver blossom carefully inside their ticket ledger, eyes softening. \"A moonflower, pressed before dawn. I'll keep it between the best pages.\""
+    },
+    {
+      "id": "gift_gear",
+      "name": "Brass Pocket Gear",
+      "price": 5,
+      "fav_npc": "bram",
+      "hint": "Oiled clockwork cog - Bram's favorite",
+      "fav_line": "Bram turns the little brass cog in his big calloused palm and lets out a rare, warm rumble of a laugh. \"Just the tooth-pitch I needed for the music box. Thank you, friend.\""
+    },
+    {
+      "id": "gift_ribbon",
+      "name": "Velvet Spool Ribbon",
+      "price": 5,
+      "fav_npc": "nell",
+      "hint": "Deep crimson trim - Nell's favorite",
+      "fav_line": "Nell holds the velvet spool up to the lantern light, beaming. \"Oh, honey - true midnight crimson! You have an eye for fine cloth. Come back anytime for first pick of the bolt.\""
+    },
+    {
+      "id": "gift_candle",
+      "name": "Silver Star Candle",
+      "price": 6,
+      "fav_npc": "sable",
+      "hint": "Cedar & moonwax - Sable's favorite",
+      "fav_line": "Sable sets the star-carved taper beside the velvet spread. \"Moonwax and cedar... the cards always speak gentler by this flame. You've a quiet gift for knowing what a soul needs.\""
+    },
+    {
+      "id": "gift_tart",
+      "name": "Warm Fig Tart",
+      "price": 5,
+      "fav_npc": "pietro",
+      "hint": "Honeyed pastry - Pietro's favorite",
+      "fav_line": "Pietro gasps with theatrical delight, hand over his heart. \"A warm fig tart! Still fragrant from the oven! Tonight the lanterns burn twice as bright for you, my star!\""
+    }
+  ],
+  "companions": [
+    {
+      "id": "moon_cat",
+      "name": "Moon Cat",
+      "price": 0,
+      "sprite": "res://assets/env/comp_moon_cat.png",
+      "icon": "res://assets/ui/icons/comp_moon_cat.png",
+      "desc": "Velvet midnight cat with an antique gold crescent collar and warm amber eyes.",
+      "pet_lines": [
+        "Moon Cat purrs like a tiny brass engine and curls around your boots.",
+        "Moon Cat bats gently at a drifting mote of lantern dust.",
+        "Moon Cat blinks slowly with golden eyes - completely at home in your cart.",
+        "Moon Cat kneads the crescent rug with velvet paws."
+      ]
+    },
+    {
+      "id": "velvet_moth",
+      "name": "Velvet Moth",
+      "price": 4,
+      "sprite": "res://assets/env/comp_velvet_moth.png",
+      "icon": "res://assets/ui/icons/comp_velvet_moth.png",
+      "desc": "Plush plum-and-gold moon-winged lantern moth that loves warm glass lamps.",
+      "pet_lines": [
+        "Velvet Moth flutters in a delighted figure-eight, shedding tiny golden sparkles.",
+        "Velvet Moth perches gently on your cuff and fans its plum wings.",
+        "Velvet Moth hums softly near the amber lantern light.",
+        "Velvet Moth twirls beside you like a miniature starry ribbon."
+      ]
+    },
+    {
+      "id": "clockwork_crow",
+      "name": "Clockwork Crow",
+      "price": 4,
+      "sprite": "res://assets/env/comp_clockwork_crow.png",
+      "icon": "res://assets/ui/icons/comp_clockwork_crow.png",
+      "desc": "Dapper tiny brass-and-midnight troupe crow with a ticking wing gear.",
+      "pet_lines": [
+        "Clockwork Crow tips its head with a cheerful metallic *tick-chirp!*",
+        "Clockwork Crow polishes a tiny brass button and bows like a stagehand.",
+        "Clockwork Crow hops twice and whistles three bars of a circus waltz.",
+        "Clockwork Crow puffs its midnight feathers proudly beside your trunk."
+      ]
+    }
+  ],
+  "dyes": [
+    {
+      "id": "original",
+      "name": "Original Cloth",
+      "price": 0,
+      "swatch": "5C437F",
+      "desc": "Natural woven finish of your equipped coat."
+    },
+    {
+      "id": "indigo",
+      "name": "Midnight Indigo",
+      "price": 0,
+      "swatch": "3E4A8F",
+      "desc": "Free starter dye steeped in starlit indigo ink."
+    },
+    {
+      "id": "crimson",
+      "name": "Velvet Crimson",
+      "price": 4,
+      "swatch": "9E2D45",
+      "desc": "Deep curtain-velvet crimson from the Big Top."
+    },
+    {
+      "id": "brass",
+      "name": "Antique Brass",
+      "price": 4,
+      "swatch": "C29A4E",
+      "desc": "Warm burnished lantern-brass and gilded thread."
+    },
+    {
+      "id": "silver",
+      "name": "Silver Mist",
+      "price": 5,
+      "swatch": "B8C0D8",
+      "desc": "Cool moonlit rail-fog silver shimmer."
+    },
+    {
+      "id": "rose",
+      "name": "Candlelit Rose",
+      "price": 5,
+      "swatch": "C46E84",
+      "desc": "Soft dusky rose warmed by stage footlights."
+    }
+  ]
+}

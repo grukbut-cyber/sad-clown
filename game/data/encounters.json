@@ -1,0 +1,1263 @@
+[
+  {
+    "id": "vesper_stage_1",
+    "kind": "npc",
+    "npc_id": "vesper",
+    "stage": 1,
+    "speaker": "VESPER",
+    "greeting": "Ah, a fresh face beneath the twilight awning. Mind your pleats, darling - the mist clings to velvet. Have you come to study the tragic art, or merely to wander?",
+    "outfit_reactions": [
+      {
+        "item": "coat_opera",
+        "line": "Crimson velvet! Now there is a coat that knows how to make an entrance in the rain."
+      },
+      {
+        "item": "coat_pierrot_cape",
+        "line": "A Pierrot cape! You dress like a sonnet written in moonlight, darling."
+      },
+      {
+        "item": "acc_tear_pendant",
+        "line": "A silver tear at the throat - you already understand our quiet melancholy."
+      }
+    ],
+    "choices": [
+      {
+        "label": "Offer a theatrical bow",
+        "stat_check": {
+          "stat": "tears",
+          "min": 2
+        },
+        "success_text": "Vesper gasps softly and applauds with gloved hands. 'Exquisite poise! Keep this coin for your debut, and find me again when the lanterns dim.'",
+        "fail_text": "You wobble slightly, though Vesper smiles kindly. 'Heart before form, dear. Come back once your sorrow has a little polish.'",
+        "success_reward": {
+          "tokens": 5,
+          "stat_bonus": {
+            "tears": 1
+          }
+        },
+        "fail_reward": {
+          "tokens": 2
+        },
+        "advances_stage": true
+      },
+      {
+        "label": "Compliment her pleated ruff",
+        "success_text": "Her eyes soften behind dark liner. 'You noticed the silver starch! Few do anymore. Take a few tokens for tea.'",
+        "fail_text": "",
+        "success_reward": {
+          "tokens": 4
+        },
+        "fail_reward": {},
+        "advances_stage": true
+      },
+      {
+        "label": "Ask about the jammed cart door",
+        "success_text": "'Ah, the old sleeper car? Bram keeps a Rusty Crowbar near his crates down the boardwalk - unless you're BOLD enough to wrench it yourself.'",
+        "fail_text": "",
+        "success_reward": {
+          "tokens": 2
+        },
+        "fail_reward": {}
+      }
+    ]
+  },
+  {
+    "id": "vesper_stage_2",
+    "kind": "npc",
+    "npc_id": "vesper",
+    "stage": 2,
+    "speaker": "VESPER",
+    "greeting": "Thank the stars you're back. My velvet script for tonight's monologue slipped beneath the damp bleachers - and the moths are eyeing the gilded pages!",
+    "outfit_reactions": [
+      {
+        "item": "hat_moth_fascinator",
+        "line": "Wearing moth wings while moths nibble my script? Bold irony, darling - help me anyway!"
+      },
+      {
+        "item": "hat_crescent",
+        "line": "That Crescent Hat catches every drop of moonlight. Just what we need to spot my pages!"
+      }
+    ],
+    "choices": [
+      {
+        "label": "Trace the moonlight under the seats",
+        "stat_check": {
+          "stat": "moon",
+          "min": 3
+        },
+        "success_text": "Your night-sharp eyes catch the gold bookmark immediately. You retrieve the script unharmed! Vesper presses it to her heart: 'Meet me once more for a midnight rehearsal.'",
+        "fail_text": "It's too dim to spot the corner cleanly, so you both crawl out dusty with half the pages. 'We'll piece it together,' she sighs warmly.",
+        "success_reward": {
+          "tokens": 6,
+          "stat_bonus": {
+            "moon": 1
+          }
+        },
+        "fail_reward": {
+          "tokens": 3
+        },
+        "advances_stage": true
+      },
+      {
+        "label": "Recite the missing verse from memory",
+        "stat_check": {
+          "stat": "tears",
+          "min": 3
+        },
+        "success_text": "You speak a quiet lament so fitting it brings a real shimmer to Vesper's eyes. 'Better than my original! Stay for a duet next time we meet.'",
+        "fail_text": "Your verse is a little clumsy, yet Vesper chuckles softly and finds the script tucked in her own sleeve. 'Still, thank you for trying.'",
+        "success_reward": {
+          "tokens": 6,
+          "stat_bonus": {
+            "tears": 1
+          }
+        },
+        "fail_reward": {
+          "tokens": 3
+        },
+        "advances_stage": true
+      },
+      {
+        "label": "Offer your warm handkerchief",
+        "success_text": "She dabs the mist from her cuffs and smiles. 'You have a gentle spirit. We'll rescue the rest together.'",
+        "fail_text": "",
+        "success_reward": {
+          "tokens": 3
+        },
+        "fail_reward": {},
+        "advances_stage": true
+      }
+    ]
+  },
+  {
+    "id": "vesper_stage_3",
+    "kind": "npc",
+    "npc_id": "vesper",
+    "stage": 3,
+    "speaker": "VESPER",
+    "greeting": "The boardwalk is hush-quiet, and the stage lanterns are just for us. Care to perform a brief midnight duet, my favorite tragedian?",
+    "outfit_reactions": [
+      {
+        "item": "coat_pierrot_cape",
+        "line": "In that Pierrot cape, you look born for the velvet curtain."
+      }
+    ],
+    "choices": [
+      {
+        "label": "Perform the Moonlit Lament duet",
+        "stat_check": {
+          "stat": "tears",
+          "min": 4
+        },
+        "success_text": "Your voices weave through the lantern haze until even the distant carousel seems to slow. Vesper bows low: 'Encore! You are a true Midnight Tragedian.'",
+        "fail_text": "You stumble on one line, turning the tragedy into a sweet, hushed laugh that echoes warmly down the planks.",
+        "success_reward": {
+          "tokens": 8,
+          "stat_bonus": {
+            "tears": 1
+          }
+        },
+        "fail_reward": {
+          "tokens": 4
+        }
+      },
+      {
+        "label": "Share quiet applause & warm tea",
+        "success_text": "You sit on the edge of the booth sipping spiced tea under the paper stars. 'No grander audience than a good friend,' Vesper murmurs.",
+        "fail_text": "",
+        "success_reward": {
+          "tokens": 5
+        }
+      }
+    ]
+  },
+  {
+    "id": "marlowe_stage_1",
+    "kind": "npc",
+    "npc_id": "marlowe",
+    "stage": 1,
+    "speaker": "MARLOWE",
+    "greeting": "Watch your hat! I'm juggling three amber lanterns and one very stubborn moth. Care to catch the fourth?",
+    "outfit_reactions": [
+      {
+        "item": "coat_brass_tailcoat",
+        "line": "Ooh, brass buttons! Don't outshine my lanterns up on the wire!"
+      },
+      {
+        "item": "hat_clockwork_top",
+        "line": "A Clockwork Top Hat! Keep the gears ticking in 3/4 time for me!"
+      }
+    ],
+    "choices": [
+      {
+        "label": "Catch the spinning lantern cleanly",
+        "stat_check": {
+          "stat": "bold",
+          "min": 2
+        },
+        "success_text": "You snatch the brass handle mid-arc without spilling a flicker! Marlowe whistles: 'Steady hands! Come back when you're ready for the high-wire.'",
+        "fail_text": "You bobble it twice before hugging it to your chest. Marlowe grins: 'Hey, still counts as a catch in my book!'",
+        "success_reward": {
+          "tokens": 5,
+          "stat_bonus": {
+            "bold": 1
+          }
+        },
+        "fail_reward": {
+          "tokens": 2
+        },
+        "advances_stage": true
+      },
+      {
+        "label": "Watch the rhythm of the shadows",
+        "stat_check": {
+          "stat": "moon",
+          "min": 2
+        },
+        "success_text": "You call out the exact beat the moth dips! Marlowe laughs: 'You've got starlight timing. Here's your cut of the hat!'",
+        "fail_text": "The lanterns blur into warm gold rings, dizzying but lovely.",
+        "success_reward": {
+          "tokens": 5
+        },
+        "fail_reward": {
+          "tokens": 2
+        },
+        "advances_stage": true
+      },
+      {
+        "label": "Applaud from the safe side",
+        "success_text": "Marlowe takes a sweeping bow on one heel. 'Always appreciate a lively front row!'",
+        "fail_text": "",
+        "success_reward": {
+          "tokens": 3
+        },
+        "fail_reward": {},
+        "advances_stage": true
+      }
+    ]
+  },
+  {
+    "id": "marlowe_stage_2",
+    "kind": "npc",
+    "npc_id": "marlowe",
+    "stage": 2,
+    "speaker": "MARLOWE",
+    "greeting": "Just in time! The high-wire guide lantern snagged on the top tent-rope, and the night breeze is rocking the poles. Lend me your nerve?",
+    "outfit_reactions": [
+      {
+        "item": "acc_pocket_watch",
+        "line": "Got a pocket watch? Time my swing to the second!"
+      }
+    ],
+    "choices": [
+      {
+        "label": "Climb the ladder & free the rope",
+        "stat_check": {
+          "stat": "bold",
+          "min": 3
+        },
+        "success_text": "You scale the creaking rungs without flinching and unhook the brass lantern! The whole midway glows warmer. 'Next time, I'll show you the rooftop stars!'",
+        "fail_text": "Halfway up the wind howls, so you steady the base while Marlowe leaps up and frees it. 'Good teamwork either way!'",
+        "success_reward": {
+          "tokens": 6,
+          "stat_bonus": {
+            "bold": 1
+          }
+        },
+        "fail_reward": {
+          "tokens": 3
+        },
+        "advances_stage": true
+      },
+      {
+        "label": "Read the wind-lull & cue the jump",
+        "stat_check": {
+          "stat": "moon",
+          "min": 3
+        },
+        "success_text": "You sense the exact breath before the breeze stills. Marlowe flips cleanly and snags the line! 'Pure night instinct! Meet me up top next time.'",
+        "fail_text": "A sudden gust blows Marlowe's cap off, though he lands smiling anyway.",
+        "success_reward": {
+          "tokens": 6,
+          "stat_bonus": {
+            "moon": 1
+          }
+        },
+        "fail_reward": {
+          "tokens": 3
+        },
+        "advances_stage": true
+      }
+    ]
+  },
+  {
+    "id": "marlowe_stage_3",
+    "kind": "npc",
+    "npc_id": "marlowe",
+    "stage": 3,
+    "speaker": "MARLOWE",
+    "greeting": "Come sit on the wagon roof with me - from up here you can see every lantern on the midway and the silver crescent right above the train tracks.",
+    "choices": [
+      {
+        "label": "Name a new constellation together",
+        "stat_check": {
+          "stat": "moon",
+          "min": 4
+        },
+        "success_text": "You trace 'The Weeping Lantern' across seven faint stars. Marlowe beams: 'That's our troupe's star now. Here - a lucky token from the high wire.'",
+        "fail_text": "You invent a lopsided clown hat in the clouds, and Marlowe laughs until his shoulders shake.",
+        "success_reward": {
+          "tokens": 8,
+          "stat_bonus": {
+            "moon": 1
+          }
+        },
+        "fail_reward": {
+          "tokens": 4
+        }
+      },
+      {
+        "label": "Watch the midway lights in comfort",
+        "success_text": "The night breeze hums through the tent ropes like a cello. Peaceful, cozy, and just a little bit wondrous.",
+        "fail_text": "",
+        "success_reward": {
+          "tokens": 5
+        }
+      }
+    ]
+  },
+  {
+    "id": "bram_stage_1",
+    "kind": "npc",
+    "npc_id": "bram",
+    "stage": 1,
+    "speaker": "BRAM",
+    "greeting": "Hmph. Evening, little star. These iron trunks aren't moving themselves. You look like you've got more spirit than the average drifter - or am I wrong?",
+    "outfit_reactions": [
+      {
+        "item": "coat_ringmaster",
+        "line": "Heh, gilt shoulders! Lookin' like you own the whole train already."
+      },
+      {
+        "item": "coat_opera",
+        "line": "Fancy crimson coat for hauling crates - I respect the nerve."
+      }
+    ],
+    "choices": [
+      {
+        "label": "Shoulder a crate right beside him",
+        "stat_check": {
+          "stat": "bold",
+          "min": 2
+        },
+        "success_text": "Bram lets out a booming laugh. 'Ha! Stronger than you look! Grab that Rusty Crowbar by the boxes if your cart door's stuck.'",
+        "fail_text": "The crate barely budges, though Bram grins and hoists it one-handed. 'Points for grit, kid.'",
+        "success_reward": {
+          "tokens": 5,
+          "stat_bonus": {
+            "bold": 1
+          }
+        },
+        "fail_reward": {
+          "tokens": 2
+        },
+        "advances_stage": true
+      },
+      {
+        "label": "Offer him a warm breather & chat",
+        "stat_check": {
+          "stat": "cozy",
+          "min": 2
+        },
+        "success_text": "His broad shoulders drop an inch. 'First soul all night to ask how my knees feel. Appreciate it.'",
+        "fail_text": "He grunts politely and wipes his brow. 'Maybe after the next crate.'",
+        "success_reward": {
+          "tokens": 4,
+          "stat_bonus": {
+            "cozy": 1
+          }
+        },
+        "fail_reward": {
+          "tokens": 2
+        },
+        "advances_stage": true
+      }
+    ]
+  },
+  {
+    "id": "bram_stage_2",
+    "kind": "npc",
+    "npc_id": "bram",
+    "stage": 2,
+    "speaker": "BRAM",
+    "greeting": "Glad it's you. The prop wagon's left wheel jammed in a mud rut and I need a second pair of hands - either muscle or a steady lantern to guide the axle pin.",
+    "choices": [
+      {
+        "label": "Heave the iron rim together",
+        "stat_check": {
+          "stat": "bold",
+          "min": 3
+        },
+        "success_text": "On three, the wheel pops free with a triumphant crunch! Bram claps your shoulder gently: 'You've earned a mug of my spiced cider next time.'",
+        "fail_text": "Your boots slip in the mud, yet the distraction lets Bram lever it free with a beam. 'Still owe you a cider!'",
+        "success_reward": {
+          "tokens": 6,
+          "stat_bonus": {
+            "bold": 1
+          }
+        },
+        "fail_reward": {
+          "tokens": 3
+        },
+        "advances_stage": true
+      },
+      {
+        "label": "Warm the frozen pin & wedge planks",
+        "stat_check": {
+          "stat": "cozy",
+          "min": 3
+        },
+        "success_text": "Your thoughtful setup slides the wheel out smooth as silk! Bram nods with real respect: 'Brains and warmth beat brute force every time.'",
+        "fail_text": "It takes a few tries, but together you get the wagon rolling before the mist thickens.",
+        "success_reward": {
+          "tokens": 6,
+          "stat_bonus": {
+            "cozy": 1
+          }
+        },
+        "fail_reward": {
+          "tokens": 3
+        },
+        "advances_stage": true
+      }
+    ]
+  },
+  {
+    "id": "bram_stage_3",
+    "kind": "npc",
+    "npc_id": "bram",
+    "stage": 3,
+    "speaker": "BRAM",
+    "greeting": "Pull up a crate. I warmed cinnamon cider over the brazier - figured you might like hearing about the old troupe that used to ride your train car.",
+    "choices": [
+      {
+        "label": "Toast to the old twilight troupe",
+        "stat_check": {
+          "stat": "cozy",
+          "min": 4
+        },
+        "success_text": "The spiced steam warms your painted cheeks as Bram recalls brass bands and velvet curtains. 'They'd be proud to see those lanterns lit again.'",
+        "fail_text": "The cider is piping hot and sweet - a quiet comfort beneath the midway stars.",
+        "success_reward": {
+          "tokens": 8,
+          "stat_bonus": {
+            "cozy": 1
+          }
+        },
+        "fail_reward": {
+          "tokens": 4
+        }
+      },
+      {
+        "label": "Ask what they left in the Second Cart",
+        "success_text": "'Their old troupe ledger and keepsake chest,' Bram says softly. 'Open it when you get through that jammed door.'",
+        "fail_text": "",
+        "success_reward": {
+          "tokens": 5
+        }
+      }
+    ]
+  },
+  {
+    "id": "nell_stage_1",
+    "kind": "npc",
+    "npc_id": "nell",
+    "stage": 1,
+    "speaker": "NELL",
+    "greeting": "Welcome to my velvet booth, sweet thing! Every stitch here holds a pinch of moonlight - coats for BOLDness, ruffs for COZY warmth. Care to browse?",
+    "outfit_reactions": [
+      {
+        "item": "acc_lace_shawl",
+        "line": "Oh, that Burgundy Lace Shawl drapes like a dream on you!"
+      },
+      {
+        "item": "bot_velvet_skirt",
+        "line": "My Velvet Troupe Skirt! You spin the lantern light right off the hem!"
+      }
+    ],
+    "choices": [
+      {
+        "label": "Browse Nell's Boutique",
+        "action": "open_shop",
+        "success_text": "",
+        "fail_text": "",
+        "success_reward": {},
+        "fail_reward": {}
+      },
+      {
+        "label": "Admire her midnight embroidery",
+        "stat_check": {
+          "stat": "cozy",
+          "min": 2
+        },
+        "success_text": "Nell beams and tucks a spare gold button into your palm. 'A true eye for craft! Come chat again - I've misplaced my favorite moon-silk swatch.'",
+        "fail_text": "Nell chuckles warmly. 'Keep wearing what feels like home, darling.'",
+        "success_reward": {
+          "tokens": 5,
+          "stat_bonus": {
+            "cozy": 1
+          }
+        },
+        "fail_reward": {
+          "tokens": 2
+        },
+        "advances_stage": true
+      }
+    ]
+  },
+  {
+    "id": "nell_stage_2",
+    "kind": "npc",
+    "npc_id": "nell",
+    "stage": 2,
+    "speaker": "NELL",
+    "greeting": "Oh, darling - my lucky brass thimble and a bolt of moon-silk rolled under the velvet racks! Help me rescue them before the dust claims them?",
+    "choices": [
+      {
+        "label": "Browse Nell's Boutique",
+        "action": "open_shop",
+        "success_text": "",
+        "fail_text": "",
+        "success_reward": {},
+        "fail_reward": {}
+      },
+      {
+        "label": "Spot the glint beneath the drapes",
+        "stat_check": {
+          "stat": "moon",
+          "min": 3
+        },
+        "success_text": "You pluck the brass thimble from the shadow like a fallen star! Nell claps with delight: 'Visit me once more for a proper tailor's blessing!'",
+        "fail_text": "You find three stray pins before the thimble rolls right to your boot. 'Close enough, sweetheart!'",
+        "success_reward": {
+          "tokens": 6,
+          "stat_bonus": {
+            "moon": 1
+          }
+        },
+        "fail_reward": {
+          "tokens": 3
+        },
+        "advances_stage": true
+      },
+      {
+        "label": "Gently fold & sort the velvet bolts",
+        "stat_check": {
+          "stat": "cozy",
+          "min": 3
+        },
+        "success_text": "The thimble clinks out of a neatly folded shawl! Nell squeezes your hands: 'You've got a tailor's tenderness.'",
+        "fail_text": "The stack leans like a crooked cake, yet the thimble pops out all the same!",
+        "success_reward": {
+          "tokens": 6,
+          "stat_bonus": {
+            "cozy": 1
+          }
+        },
+        "fail_reward": {
+          "tokens": 3
+        },
+        "advances_stage": true
+      }
+    ]
+  },
+  {
+    "id": "nell_stage_3",
+    "kind": "npc",
+    "npc_id": "nell",
+    "stage": 3,
+    "speaker": "NELL",
+    "greeting": "My favorite muse! I stitched a tiny silver moon inside your collar seam for luck - and set aside a little boutique stipend just for you.",
+    "choices": [
+      {
+        "label": "Browse Nell's Boutique",
+        "action": "open_shop",
+        "success_text": "",
+        "fail_text": "",
+        "success_reward": {},
+        "fail_reward": {}
+      },
+      {
+        "label": "Accept the tailor's blessing",
+        "success_text": "Nell ties a stray ribbon around your wrist and slips gleaming tokens into your pocket. 'Wear your heart on your velvet sleeve, darling!'",
+        "fail_text": "",
+        "success_reward": {
+          "tokens": 8,
+          "stat_bonus": {
+            "cozy": 1
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "midway_lost_ticket",
+    "kind": "random",
+    "npc_id": "vesper",
+    "speaker": "LOST TICKET",
+    "greeting": "A gilt circus ticket flutters across the boardwalk planks, stamped with a weeping crescent moon and dated ten autumns ago.",
+    "choices": [
+      {
+        "label": "Hold it up to the lantern light",
+        "stat_check": {
+          "stat": "moon",
+          "min": 2
+        },
+        "success_text": "Hidden ink shimmers along the margin - a secret booth riddle! You trade it at the box office for gleaming Moon Tokens.",
+        "fail_text": "The ink is faded, yet the gilded stub itself fetches a couple tokens from a collector.",
+        "success_reward": {
+          "tokens": 5
+        },
+        "fail_reward": {
+          "tokens": 2
+        }
+      },
+      {
+        "label": "Tuck it gently into your coat pocket",
+        "success_text": "A wistful little keepsake from a troupe long past. Somehow your step feels a touch gentler.",
+        "fail_text": "",
+        "success_reward": {
+          "tokens": 3,
+          "stat_bonus": {
+            "tears": 1
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "midway_moth_busker",
+    "kind": "random",
+    "npc_id": "marlowe",
+    "speaker": "MOTH BUSKER",
+    "greeting": "Beside a flickering brass post, an accordion hums a soft 3/4 waltz all by itself while pale twilight moths dance around the bellows.",
+    "choices": [
+      {
+        "label": "Waltz a slow circle on the boards",
+        "stat_check": {
+          "stat": "cozy",
+          "min": 2
+        },
+        "success_text": "Passersby pause to smile and toss Moon Tokens into the open velvet case - sharing half with you!",
+        "fail_text": "Your boots tap a little shyly, yet the moths swirl around your shoulders like tiny lanterns.",
+        "success_reward": {
+          "tokens": 5
+        },
+        "fail_reward": {
+          "tokens": 2
+        }
+      },
+      {
+        "label": "Hum a melancholic harmony",
+        "stat_check": {
+          "stat": "tears",
+          "min": 2
+        },
+        "success_text": "The bittersweet melody hushes the whole midway for one golden moment. A listener presses coins into your glove.",
+        "fail_text": "Your voice cracks softly, though the accordion wheezes an encouraging chord.",
+        "success_reward": {
+          "tokens": 5
+        },
+        "fail_reward": {
+          "tokens": 2
+        }
+      }
+    ]
+  },
+  {
+    "id": "midway_fortune_mirror",
+    "kind": "random",
+    "npc_id": "nell",
+    "speaker": "FORTUNE MIRROR",
+    "greeting": "A velvet-draped fortune mirror leans against an empty booth. Its silvered glass reflects not your face, but a starlit train steaming through purple clouds.",
+    "choices": [
+      {
+        "label": "Stare boldly into the glass",
+        "stat_check": {
+          "stat": "bold",
+          "min": 3
+        },
+        "success_text": "The glass chimes and spits a handful of antique Moon Tokens into the brass tray! 'Fortune favors the fearless,' whispers the frame.",
+        "fail_text": "The reflection blinks back and fogs over - leaving two warm coins on the sill.",
+        "success_reward": {
+          "tokens": 6
+        },
+        "fail_reward": {
+          "tokens": 2
+        }
+      },
+      {
+        "label": "Polish the dusty brass rim",
+        "success_text": "The mirror clears to a warm golden glow, rewarding your kindness with a gentle chime and tokens.",
+        "fail_text": "",
+        "success_reward": {
+          "tokens": 4
+        }
+      }
+    ]
+  },
+  {
+    "id": "midway_tea_cart",
+    "kind": "random",
+    "npc_id": "bram",
+    "speaker": "MIDNIGHT TEA CART",
+    "greeting": "A copper kettle whistles softly on an unattended striped tea cart. A chalkboard sign reads: 'Lavender & Clove - Pay in Stories or Smiles.'",
+    "choices": [
+      {
+        "label": "Pour a steaming cup & leave a note",
+        "stat_check": {
+          "stat": "cozy",
+          "min": 3
+        },
+        "success_text": "The warmth settles straight into your bones, and underneath the saucer sits a thank-you pouch of Moon Tokens!",
+        "fail_text": "The lavender tea is soothing and sweet, taking the chill right off the night air.",
+        "success_reward": {
+          "tokens": 5,
+          "stat_bonus": {
+            "cozy": 1
+          }
+        },
+        "fail_reward": {
+          "tokens": 3
+        }
+      },
+      {
+        "label": "Read the tea leaves at the bottom",
+        "stat_check": {
+          "stat": "moon",
+          "min": 3
+        },
+        "success_text": "The leaves curl into a crescent key! You feel sharper, calmer, and richer by a few lucky tokens.",
+        "fail_text": "They look mostly like a sleepy clown hat, which is good luck in its own right.",
+        "success_reward": {
+          "tokens": 5,
+          "stat_bonus": {
+            "moon": 1
+          }
+        },
+        "fail_reward": {
+          "tokens": 2
+        }
+      }
+    ]
+  },
+  {
+    "id": "second_cart_ledger",
+    "kind": "discovery",
+    "npc_id": "vesper",
+    "speaker": "TROUPE LEDGER",
+    "greeting": "Inside the brass-bound keepsake chest lies the velvet-bound Ledger of the Midnight Lantern Troupe - filled with hand-drawn costume sketches, pressed paper stars, and a letter addressed 'To Whoever Lights Our Cart Again.'",
+    "choices": [
+      {
+        "label": "Read the troupe's farewell letter",
+        "success_text": "'May these velvet walls shelter quiet hearts, bold dreams, and every sad clown seeking a home on the rails. Our banners, patchwork rugs, and relics are yours now!' (Unlocked 4 Troupe Relic decors for BOTH train carts!)",
+        "fail_text": "",
+        "success_reward": {
+          "tokens": 8,
+          "stat_bonus": {
+            "moon": 1
+          },
+          "unlock": "ledger_found"
+        }
+      },
+      {
+        "label": "Trace the gilded costume sketches",
+        "success_text": "Notes on pleated collars, moon-silk dyes, and lantern waltzes fill the margins - along with a velvet pouch of keepsake tokens and the troupe's stored furnishings! (Unlocked 4 Troupe Relic decors for BOTH train carts!)",
+        "fail_text": "",
+        "success_reward": {
+          "tokens": 8,
+          "stat_bonus": {
+            "cozy": 1
+          },
+          "unlock": "ledger_found"
+        }
+      }
+    ]
+  },
+  {
+    "id": "sable_stage_1",
+    "kind": "npc",
+    "npc_id": "sable",
+    "stage": 1,
+    "speaker": "SABLE",
+    "greeting": "Step beneath the burgundy fringe, traveler. Mind the wax drips - my candles are dramatic tonight. I am Sable. Sit, and let us see what the twilight cards gossip about you.",
+    "outfit_reactions": [
+      {
+        "item": "acc_sable_tarot",
+        "line": "My Moon Amulet suits you better than it ever suited me. The deck already recognizes an old friend."
+      },
+      {
+        "item": "coat_pierrot_cape",
+        "line": "Moonlit pleats in a velvet tent - you certainly know how to flatter a fortuneteller's lighting."
+      }
+    ],
+    "choices": [
+      {
+        "label": "Ask what the cards see",
+        "stat_check": {
+          "stat": "moon",
+          "min": 2
+        },
+        "success_text": "Sable fans three gilt cards across the cloth. 'A quiet sleeper car, a stubborn lock, and a troupe that has been waiting for a gentler voice.' She slides you tokens with a dry smile.",
+        "fail_text": "Sable tilts her head amusedly. 'The smoke is shy tonight, darling. Build a little more MOON and ask me again - meanwhile, have a coin for the booth.'",
+        "success_reward": {
+          "tokens": 6,
+          "stat_bonus": {
+            "moon": 1
+          },
+          "bond": 2
+        },
+        "fail_reward": {
+          "tokens": 3,
+          "bond": 1
+        },
+        "advances_stage": true
+      },
+      {
+        "label": "Draw a Midnight Tarot Card",
+        "action": "open_tarot",
+        "success_text": "",
+        "fail_text": "",
+        "success_reward": {},
+        "fail_reward": {}
+      },
+      {
+        "label": "Admire her brass moon pin",
+        "success_text": "Sable touches the crescent at her brow. 'Won it off a traveling clockmaker in '98. Flattery works terribly well on me, dear - take a few tokens.'",
+        "fail_text": "",
+        "success_reward": {
+          "tokens": 4,
+          "bond": 2
+        },
+        "fail_reward": {},
+        "advances_stage": true
+      }
+    ]
+  },
+  {
+    "id": "sable_stage_2",
+    "kind": "npc",
+    "npc_id": "sable",
+    "stage": 2,
+    "speaker": "SABLE",
+    "greeting": "You return with lantern dust on your hem. Good. The deck has been tapping against its velvet box all evening - it says someone in this troupe has been keeping a gentler secret.",
+    "outfit_reactions": [
+      {
+        "item": "acc_sable_tarot",
+        "line": "The brass crescent catches the candle flame just right. You wear midnight well."
+      }
+    ],
+    "choices": [
+      {
+        "label": "Share a quiet sorrow",
+        "stat_check": {
+          "stat": "tears",
+          "min": 3
+        },
+        "success_text": "Sable listens without interrupting, then flips a silver-edged card. 'Grief is just love with nowhere to park its trunk, darling. You belong here.'",
+        "fail_text": "She pours you a thimble of spiced plum tea anyway. 'No rush. Keep your heart warm and come sit whenever the midway gets loud.'",
+        "success_reward": {
+          "tokens": 7,
+          "stat_bonus": {
+            "tears": 1,
+            "moon": 1
+          },
+          "bond": 3
+        },
+        "fail_reward": {
+          "tokens": 4,
+          "bond": 2
+        },
+        "advances_stage": true
+      },
+      {
+        "label": "Draw a Midnight Tarot Card",
+        "action": "open_tarot",
+        "success_text": "",
+        "fail_text": "",
+        "success_reward": {},
+        "fail_reward": {}
+      },
+      {
+        "label": "Ask about Pietro's booth",
+        "success_text": "'That old stagehand? He insists his ring toss is pure skill, though I suspect he rigs the lanterns to glow brighter when you walk in.'",
+        "fail_text": "",
+        "success_reward": {
+          "tokens": 4,
+          "bond": 2
+        },
+        "fail_reward": {},
+        "advances_stage": true
+      }
+    ]
+  },
+  {
+    "id": "sable_stage_3",
+    "kind": "npc",
+    "npc_id": "sable",
+    "stage": 3,
+    "speaker": "SABLE",
+    "greeting": "The candles burn steadier when you're at my table. Half the troupe pretends not to believe in fortunes, yet they all ask me if you're staying through winter.",
+    "outfit_reactions": [
+      {
+        "item": "acc_sable_tarot",
+        "line": "My amulet and your quiet poise - we could open a second parlor on the sleeper train."
+      }
+    ],
+    "choices": [
+      {
+        "label": "Draw a Midnight Tarot Card",
+        "action": "open_tarot",
+        "success_text": "",
+        "fail_text": "",
+        "success_reward": {},
+        "fail_reward": {}
+      },
+      {
+        "label": "Read a fortune for Sable instead",
+        "stat_check": {
+          "stat": "moon",
+          "min": 4
+        },
+        "success_text": "Sable laughs - a real, unguarded sound - as you turn over The Velvet Moon. 'Bold of you to turn the deck on its keeper! Best reading I've had in twenty years.'",
+        "fail_text": "She chuckles softly and steadies your hand. 'Not bad for an apprentice! Keep practicing with my deck anytime.'",
+        "success_reward": {
+          "tokens": 8,
+          "stat_bonus": {
+            "moon": 1
+          },
+          "bond": 3
+        },
+        "fail_reward": {
+          "tokens": 4,
+          "bond": 2
+        }
+      },
+      {
+        "label": "Sit quietly in the candlelight",
+        "success_text": "No words needed. Just warm wax, distant waltz notes, and two cups of plum tea between friends.",
+        "fail_text": "",
+        "success_reward": {
+          "tokens": 4,
+          "stat_bonus": {
+            "cozy": 1
+          },
+          "bond": 2
+        },
+        "fail_reward": {}
+      }
+    ]
+  },
+  {
+    "id": "pietro_stage_1",
+    "kind": "npc",
+    "npc_id": "pietro",
+    "stage": 1,
+    "speaker": "PIETRO",
+    "greeting": "Ho there, friend! Mind the rigging ropes - old habit from forty years backstage! I'm Pietro. Step right up to the Lantern Ring Toss: steady wrist, warm heart, shiny Moon Tokens!",
+    "outfit_reactions": [
+      {
+        "item": "hat_pietro_beret",
+        "line": "Aha! Look at that stagehand cap! You wear it with twice the swagger I ever managed!"
+      },
+      {
+        "item": "coat_opera",
+        "line": "Velvet opera coat! Now that's opening-night grandeur right there!"
+      }
+    ],
+    "choices": [
+      {
+        "label": "Play Lantern Ring Toss!",
+        "action": "open_ring_toss",
+        "success_text": "",
+        "fail_text": "",
+        "success_reward": {},
+        "fail_reward": {}
+      },
+      {
+        "label": "Test a brass ring's balance",
+        "stat_check": {
+          "stat": "bold",
+          "min": 2
+        },
+        "success_text": "You spin the brass ring cleanly on one finger. Pietro beams and claps! 'Natural stagehand's wrist! Here's a starter purse - try the real booth next!'",
+        "fail_text": "The ring wobbles with a merry clink. Pietro laughs warmly. 'Every great act starts with a wobble! Take a couple tokens on the house.'",
+        "success_reward": {
+          "tokens": 6,
+          "stat_bonus": {
+            "bold": 1
+          },
+          "bond": 2
+        },
+        "fail_reward": {
+          "tokens": 3,
+          "bond": 1
+        },
+        "advances_stage": true
+      },
+      {
+        "label": "Ask about his old backstage days",
+        "success_text": "'Pulled curtains for three continents of sad clowns and singing bears! Now I just keep the lanterns lit so folks have somewhere warm to land.'",
+        "fail_text": "",
+        "success_reward": {
+          "tokens": 4,
+          "stat_bonus": {
+            "cozy": 1
+          },
+          "bond": 2
+        },
+        "fail_reward": {},
+        "advances_stage": true
+      }
+    ]
+  },
+  {
+    "id": "pietro_stage_2",
+    "kind": "npc",
+    "npc_id": "pietro",
+    "stage": 2,
+    "speaker": "PIETRO",
+    "greeting": "Welcome back to the brightest corner of the tent! I oiled the brass hooks and swapped in fresh amber wicks just in case you felt like ringing a lantern tonight.",
+    "outfit_reactions": [
+      {
+        "item": "hat_pietro_beret",
+        "line": "Best-dressed stagehand on the midway, hands down!"
+      }
+    ],
+    "choices": [
+      {
+        "label": "Play Lantern Ring Toss!",
+        "action": "open_ring_toss",
+        "success_text": "",
+        "fail_text": "",
+        "success_reward": {},
+        "fail_reward": {}
+      },
+      {
+        "label": "Help him tighten a tent guy-rope",
+        "stat_check": {
+          "stat": "cozy",
+          "min": 3
+        },
+        "success_text": "Together you knot the velvet tie-back in seconds. Pietro pats your shoulder proudly. 'Good hands, good company. The tent feels steadier already.'",
+        "fail_text": "He chuckles and finishes the hitch with a flourish. 'It's the showing up that counts, kid - er, friend! Grab a mug of cider anytime.'",
+        "success_reward": {
+          "tokens": 7,
+          "stat_bonus": {
+            "cozy": 1
+          },
+          "bond": 3
+        },
+        "fail_reward": {
+          "tokens": 4,
+          "bond": 2
+        },
+        "advances_stage": true
+      },
+      {
+        "label": "Ask how he and Sable share a tent",
+        "success_text": "'She brings the mystery, I bring the cheering section! Honestly, she secretly keeps score when you toss rings.'",
+        "fail_text": "",
+        "success_reward": {
+          "tokens": 4,
+          "bond": 2
+        },
+        "fail_reward": {},
+        "advances_stage": true
+      }
+    ]
+  },
+  {
+    "id": "pietro_stage_3",
+    "kind": "npc",
+    "npc_id": "pietro",
+    "stage": 3,
+    "speaker": "PIETRO",
+    "greeting": "My favorite challenger! The lanterns practically swing toward your rings now. Ready for another round, or just here to swap midnight stories?",
+    "outfit_reactions": [
+      {
+        "item": "hat_pietro_beret",
+        "line": "Two caps, one booth - we're officially partners in the lantern business!"
+      }
+    ],
+    "choices": [
+      {
+        "label": "Play Lantern Ring Toss!",
+        "action": "open_ring_toss",
+        "success_text": "",
+        "fail_text": "",
+        "success_reward": {},
+        "fail_reward": {}
+      },
+      {
+        "label": "Toast the troupe with warm cider",
+        "stat_check": {
+          "stat": "bold",
+          "min": 4
+        },
+        "success_text": "Pietro raises a tin mug high. 'To the quiet clowns, the late trains, and the ones who keep the lanterns burning!' The whole tent feels aglow.",
+        "fail_text": "He clinks mugs with you warmly. 'No speech needed - just glad you're part of this outfit.'",
+        "success_reward": {
+          "tokens": 8,
+          "stat_bonus": {
+            "bold": 1,
+            "cozy": 1
+          },
+          "bond": 3
+        },
+        "fail_reward": {
+          "tokens": 4,
+          "bond": 2
+        }
+      }
+    ]
+  },
+  {
+    "id": "bond_beat_vesper",
+    "kind": "bond",
+    "npc_id": "vesper",
+    "speaker": "VESPER (BOND)",
+    "greeting": "After the last midway bell, Vesper lowers her ticket punch and smiles without a trace of stage tragedy. 'You know, darling... I used to think no one stayed past the curtain call. Thank you for proving an old pierrot wrong.'",
+    "outfit_reactions": [],
+    "choices": [
+      {
+        "label": "Share a quiet midnight moment",
+        "success_text": "She pins a spare crimson ribbon neatly beside your collar and slips you a late-night keepsake purse.",
+        "fail_text": "",
+        "success_reward": {
+          "tokens": 8,
+          "stat_bonus": {
+            "tears": 1
+          },
+          "bond": 2
+        },
+        "fail_reward": {}
+      }
+    ]
+  },
+  {
+    "id": "bond_beat_marlowe",
+    "kind": "bond",
+    "npc_id": "marlowe",
+    "speaker": "MARLOWE (BOND)",
+    "greeting": "Marlowe dims his brass lantern to a soft ember and leans against the rail. 'Funny thing - the fog along the tracks doesn't feel half as lonely since your cart lit up. Glad you're riding with us.'",
+    "outfit_reactions": [],
+    "choices": [
+      {
+        "label": "Share a quiet midnight moment",
+        "success_text": "He grins crookedly and tosses you a warm pocketful of Moon Tokens.",
+        "fail_text": "",
+        "success_reward": {
+          "tokens": 8,
+          "stat_bonus": {
+            "cozy": 1
+          },
+          "bond": 2
+        },
+        "fail_reward": {}
+      }
+    ]
+  },
+  {
+    "id": "bond_beat_bram",
+    "kind": "bond",
+    "npc_id": "bram",
+    "speaker": "BRAM (BOND)",
+    "greeting": "Bram sets down his hammer and offers you a quiet, rock-steady nod. 'Fixed a lot of busted hinges in my life. Never thought a newcomer would end up mending the whole troupe's spirits.'",
+    "outfit_reactions": [],
+    "choices": [
+      {
+        "label": "Share a quiet midnight moment",
+        "success_text": "He presses a handful of tokens into your palm with gentle care.",
+        "fail_text": "",
+        "success_reward": {
+          "tokens": 8,
+          "stat_bonus": {
+            "bold": 1
+          },
+          "bond": 2
+        },
+        "fail_reward": {}
+      }
+    ]
+  },
+  {
+    "id": "bond_beat_nell",
+    "kind": "bond",
+    "npc_id": "nell",
+    "speaker": "NELL (BOND)",
+    "greeting": "Nell pauses her silver needle under the shop lamp. 'I stitch coats for everyone, love, but yours are the only ones I add extra starlight thread to when nobody's looking. You've got real troupe heart.'",
+    "outfit_reactions": [],
+    "choices": [
+      {
+        "label": "Share a quiet midnight moment",
+        "success_text": "She winks and slides a neat velvet pouch of tokens across the counter.",
+        "fail_text": "",
+        "success_reward": {
+          "tokens": 8,
+          "stat_bonus": {
+            "moon": 1
+          },
+          "bond": 2
+        },
+        "fail_reward": {}
+      }
+    ]
+  },
+  {
+    "id": "bond_beat_sable",
+    "kind": "bond",
+    "npc_id": "sable",
+    "speaker": "SABLE (BOND)",
+    "greeting": "Sable sets her tarot deck face-down for once. 'No cards tonight, darling. I don't need arcana to know you've become the warmest lantern in this whole midnight circus.'",
+    "outfit_reactions": [],
+    "choices": [
+      {
+        "label": "Share a quiet midnight moment",
+        "success_text": "She pours two cups of spiced plum tea and leaves a gleaming stack of tokens by your hand.",
+        "fail_text": "",
+        "success_reward": {
+          "tokens": 8,
+          "stat_bonus": {
+            "moon": 1
+          },
+          "bond": 2
+        },
+        "fail_reward": {}
+      }
+    ]
+  },
+  {
+    "id": "bond_beat_pietro",
+    "kind": "bond",
+    "npc_id": "pietro",
+    "speaker": "PIETRO (BOND)",
+    "greeting": "Pietro hangs up his last brass ring and beams with genuine pride. 'Forty years backstage, and I've never seen anyone brighten a tent the way you do. My booth is always yours, friend.'",
+    "outfit_reactions": [],
+    "choices": [
+      {
+        "label": "Share a quiet midnight moment",
+        "success_text": "He gives a theatrical bow and hands you a winner's pouch of Moon Tokens.",
+        "fail_text": "",
+        "success_reward": {
+          "tokens": 8,
+          "stat_bonus": {
+            "cozy": 1
+          },
+          "bond": 2
+        },
+        "fail_reward": {}
+      }
+    ]
+  }
+]

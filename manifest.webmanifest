@@ -1,0 +1,25 @@
+{
+  "name": "Sad Clown",
+  "short_name": "Sad Clown",
+  "description": "Archadia Twilight Troupe — Cozy Gothic Portrait Game (v1.0)",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "theme_color": "#17112B",
+  "background_color": "#17112B",
+  "icons": [
+    {
+      "src": "apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

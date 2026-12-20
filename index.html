@@ -261,7 +261,17 @@ const engine = new Engine(GODOT_CONFIG);
 	}
 }());
 		</script>
-		<script>if ("serviceWorker" in navigator) { window.addEventListener("load", function () { navigator.serviceWorker.register("./sw.js").catch(function () {}); }); }</script>
+		<script>if ("serviceWorker" in navigator) { window.addEventListener("load", function () {
+	// Register after the engine's large wasm/pck downloads settle: on GitHub Pages an immediate
+	// first-visit install can fail ("operation failed"), so wait briefly and retry if not active yet.
+	setTimeout(function () {
+		(function reg(n) {
+			navigator.serviceWorker.register("./sw.js").then(function (r) {
+				setTimeout(function () { if (!r.active && n < 5) reg(n + 1); }, 4000);
+			}, function () { if (n < 5) setTimeout(function () { reg(n + 1); }, 3000); });
+		})(0);
+	}, 6000);
+}); }</script>
 </body>
 </html>
 
